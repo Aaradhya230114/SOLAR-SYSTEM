@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .alert {
+            color: deeppink;
+            background-color: lightpink;
+            padding: 5px;
+        }
+    </style>
+</head>
+
+<body>
+    <header>
+        <h1 id="heading" style="font-family: cursive;color: red;">WELCOME</h1>
+        <h2 style="font-family: cursive;color: rgb(6, 6, 95);">OUR SOLAR SYSTEM</h2>
+        <p style="font-family: monospace; color: blue;"></p>
+        <img src="https://i.pinimg.com/originals/d0/0c/60/d00c60a369aca73e7b488645aea8f5c6.gif" alt="penguin">
+    </header>
+    <p>How are you ?</p>
+    <script>
+        let div = document.createElement("div")
+        div.id = "paragraph"
+        div.className = "alert"
+        div.innerHTML = "<p> Congrats! You have created a div </p>"
+        document.body.append(div)
+        let heading = document.getElementById("heading")
+        heading.innerHTML = "&#128512"
+        document.querySelector("header p").innerHTML = "<strong> GOOD JOB </strong>"
+
+    </script>
+</body>
+
+</html>
